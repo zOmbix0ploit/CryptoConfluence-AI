@@ -1,14 +1,1 @@
-{
-  "status": "ok",
-  "utc_now": "2026-11-29T01:33:07.706600+00:00",
-  "binance_ws": "CONNECTED",
-  "supabase_configured": true,
-  "llm_configured": false,
-  "news_configured": true,
-  "last_market_update": "2026-11-29T01:33:07.068247+00:00",
-  "details": {
-    "last_error": null,
-    "news_error": null,
-    "symbols": 120
-  }
-}
+{"status":"ok","utc_now":"2026-11-29T01:39:36.851194+00:00","binance_ws":"CONNECTED","supabase_configured":true,"llm_configured":false,"news_configured":true,"last_market_update":"2026-11-29T01:39:36.078428+00:00","details":{"last_error":null,"news_error":null,"symbols":120}}
