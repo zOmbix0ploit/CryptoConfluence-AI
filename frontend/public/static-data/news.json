@@ -1,1 +1,123 @@
-{"items":[{"news_id":"f82901684441c323e361dfe527d81695222e90dfd946611659e6827fac0db9aa","ticker":"BTC","headline":"CoinMarketCap Macro Intelligence: Fear & Greed Index at 55/100 (Neutral) | Global Market Cap +0.00% | BTC Dominance 56.0%","sentiment":"BULLISH","sentiment_score":0.785,"impact_level":"HIGH","category":"MACRO","source":"CoinMarketCap Pro","published_at":"2026-11-29T18:09:09.974550Z","confidence":0.9,"reason":"CoinMarketCap Pro global telemetry signals BULLISH macro conditions: Fear & Greed=55 (Neutral), 24h Global Volume Δ=+0.00%, BTC.D=56.0%."},{"news_id":"b813662a8bee6107f017c40d72bd1665da34bf2ff10362a8ae40c76ddda6bac0","ticker":"BNB","headline":"Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’","sentiment":"BULLISH","sentiment_score":0.78,"impact_level":"HIGH","category":"ETF","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-29T12:43:57Z","confidence":0.8285842264618055,"reason":"Heuristic engine detected positive market/catalyst keywords in headline."},{"news_id":"8ba5ab5a54d5c8ea48466423e74a410f8d57ba38abacab088f6ba4933e2fe497","ticker":"BTC","headline":"Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization","sentiment":"BEARISH","sentiment_score":0.78,"impact_level":"MEDIUM","category":"OTHER","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-28T19:06:11Z","confidence":0.722,"reason":"Heuristic engine detected downside risk or negative catalyst keywords."},{"news_id":"1584874daf9a2d5966186c80bce9a6160cb353e6ab897dc025c92b9e23e9b508","ticker":"BTC","headline":"Tether adds $10 million in Bitdeer stock after holding through an 87% drop","sentiment":"BEARISH","sentiment_score":0.78,"impact_level":"MEDIUM","category":"OTHER","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-28T16:01:54Z","confidence":0.722,"reason":"Heuristic engine detected downside risk or negative catalyst keywords."},{"news_id":"d93f502dac02bf5de6802eca125adb08e514c2a24e79c576ebd47e405ce75106","ticker":"BTC","headline":"Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.","sentiment":"BEARISH","sentiment_score":0.78,"impact_level":"HIGH","category":"EXPLOIT","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-28T14:00:00Z","confidence":0.7670000000000001,"reason":"Heuristic engine detected downside risk or negative catalyst keywords."},{"news_id":"b516a99376ebc322d5b436f8e5d49992b7746d0726add67c3506cf38203bd876","ticker":"BTC","headline":"Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value","sentiment":"NEUTRAL","sentiment_score":0.55,"impact_level":"MEDIUM","category":"OTHER","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-28T13:02:18Z","confidence":0.67,"reason":"Balanced or informational coverage without strong directional bias."},{"news_id":"e326409dfa9082420ba2e668433c48758732faaa0c4d38eb60c410fd4afd80cc","ticker":"TRUMP","headline":"Trump-linked crypto token WLFI plunges 50% to record lows","sentiment":"BEARISH","sentiment_score":0.78,"impact_level":"HIGH","category":"OTHER","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-28T09:32:51Z","confidence":0.807,"reason":"Heuristic engine detected downside risk or negative catalyst keywords."},{"news_id":"feef44d8ad1483c6dd95d79ad4d3e7f14929d252a8e2d2d381712500a34ec24b","ticker":"BTC","headline":"Kalshi turns to small businesses as legal battles threaten forecasts on sports","sentiment":"NEUTRAL","sentiment_score":0.55,"impact_level":"MEDIUM","category":"OTHER","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-27T13:19:10Z","confidence":0.6300000000000001,"reason":"Balanced or informational coverage without strong directional bias."},{"news_id":"53653ecca88bf49df72d8b28e236a3e2150a54cb79a146e13cbe1d4781f082df","ticker":"BTC","headline":"Bitcoin 'death cross' is coming. Here's what happened after previous 13.","sentiment":"NEUTRAL","sentiment_score":0.55,"impact_level":"MEDIUM","category":"OTHER","source":"CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data","published_at":"2026-11-27T12:16:07Z","confidence":0.6300000000000001,"reason":"Balanced or informational coverage without strong directional bias."}],"error":null,"count":9}
+{
+  "items": [
+    {
+      "news_id": "f82901684441c323e361dfe527d81695222e90dfd946611659e6827fac0db9aa",
+      "ticker": "BTC",
+      "headline": "CoinMarketCap Macro Intelligence: Fear & Greed Index at 55/100 (Neutral) | Global Market Cap +0.00% | BTC Dominance 56.0%",
+      "sentiment": "BULLISH",
+      "sentiment_score": 0.785,
+      "impact_level": "HIGH",
+      "category": "MACRO",
+      "source": "CoinMarketCap Pro",
+      "published_at": "2026-11-29T18:13:14.039836Z",
+      "confidence": 0.9,
+      "reason": "CoinMarketCap Pro global telemetry signals BULLISH macro conditions: Fear & Greed=55 (Neutral), 24h Global Volume \u0394=+0.00%, BTC.D=56.0%."
+    },
+    {
+      "news_id": "b813662a8bee6107f017c40d72bd1665da34bf2ff10362a8ae40c76ddda6bac0",
+      "ticker": "BNB",
+      "headline": "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
+      "sentiment": "BULLISH",
+      "sentiment_score": 0.78,
+      "impact_level": "HIGH",
+      "category": "ETF",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-29T12:43:57Z",
+      "confidence": 0.8283017693032408,
+      "reason": "Heuristic engine detected positive market/catalyst keywords in headline."
+    },
+    {
+      "news_id": "8ba5ab5a54d5c8ea48466423e74a410f8d57ba38abacab088f6ba4933e2fe497",
+      "ticker": "BTC",
+      "headline": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "sentiment": "BEARISH",
+      "sentiment_score": 0.78,
+      "impact_level": "MEDIUM",
+      "category": "OTHER",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-28T19:06:11Z",
+      "confidence": 0.722,
+      "reason": "Heuristic engine detected downside risk or negative catalyst keywords."
+    },
+    {
+      "news_id": "1584874daf9a2d5966186c80bce9a6160cb353e6ab897dc025c92b9e23e9b508",
+      "ticker": "BTC",
+      "headline": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "sentiment": "BEARISH",
+      "sentiment_score": 0.78,
+      "impact_level": "MEDIUM",
+      "category": "OTHER",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-28T16:01:54Z",
+      "confidence": 0.722,
+      "reason": "Heuristic engine detected downside risk or negative catalyst keywords."
+    },
+    {
+      "news_id": "d93f502dac02bf5de6802eca125adb08e514c2a24e79c576ebd47e405ce75106",
+      "ticker": "BTC",
+      "headline": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
+      "sentiment": "BEARISH",
+      "sentiment_score": 0.78,
+      "impact_level": "HIGH",
+      "category": "EXPLOIT",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-28T14:00:00Z",
+      "confidence": 0.7670000000000001,
+      "reason": "Heuristic engine detected downside risk or negative catalyst keywords."
+    },
+    {
+      "news_id": "b516a99376ebc322d5b436f8e5d49992b7746d0726add67c3506cf38203bd876",
+      "ticker": "BTC",
+      "headline": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "sentiment": "NEUTRAL",
+      "sentiment_score": 0.55,
+      "impact_level": "MEDIUM",
+      "category": "OTHER",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-28T13:02:18Z",
+      "confidence": 0.67,
+      "reason": "Balanced or informational coverage without strong directional bias."
+    },
+    {
+      "news_id": "e326409dfa9082420ba2e668433c48758732faaa0c4d38eb60c410fd4afd80cc",
+      "ticker": "TRUMP",
+      "headline": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "sentiment": "BEARISH",
+      "sentiment_score": 0.78,
+      "impact_level": "HIGH",
+      "category": "OTHER",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-28T09:32:51Z",
+      "confidence": 0.807,
+      "reason": "Heuristic engine detected downside risk or negative catalyst keywords."
+    },
+    {
+      "news_id": "feef44d8ad1483c6dd95d79ad4d3e7f14929d252a8e2d2d381712500a34ec24b",
+      "ticker": "BTC",
+      "headline": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
+      "sentiment": "NEUTRAL",
+      "sentiment_score": 0.55,
+      "impact_level": "MEDIUM",
+      "category": "OTHER",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-27T13:19:10Z",
+      "confidence": 0.6300000000000001,
+      "reason": "Balanced or informational coverage without strong directional bias."
+    },
+    {
+      "news_id": "53653ecca88bf49df72d8b28e236a3e2150a54cb79a146e13cbe1d4781f082df",
+      "ticker": "BTC",
+      "headline": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
+      "sentiment": "NEUTRAL",
+      "sentiment_score": 0.55,
+      "impact_level": "MEDIUM",
+      "category": "OTHER",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "published_at": "2026-11-27T12:16:07Z",
+      "confidence": 0.6300000000000001,
+      "reason": "Balanced or informational coverage without strong directional bias."
+    }
+  ],
+  "error": null,
+  "count": 9
+}
