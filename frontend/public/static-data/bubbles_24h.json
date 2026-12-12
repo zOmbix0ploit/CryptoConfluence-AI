@@ -1,1 +1,1086 @@
-{"timeframe":"24h","bubbles":[{"symbol":"BTCUSDT","display_symbol":"BTC/USDT","price":47602.8,"change":2.423,"volume":1157151246.3144414,"volume_ratio":0.5182452792022635,"momentum_score":15.0},{"symbol":"ETHUSDT","display_symbol":"ETH/USDT","price":1464.85,"change":1.874,"volume":318059154.169611,"volume_ratio":0.9488249008054387,"momentum_score":15.0},{"symbol":"SOLUSDT","display_symbol":"SOL/USDT","price":57.82,"change":1.868,"volume":249962063.08754,"volume_ratio":1.1948734763715296,"momentum_score":15.0},{"symbol":"ZECUSDT","display_symbol":"ZEC/USDT","price":746.77,"change":4.494,"volume":136277639.6583,"volume_ratio":0.8584650743347187,"momentum_score":20.3},{"symbol":"XRPUSDT","display_symbol":"XRP/USDT","price":0.7795,"change":0.438,"volume":88601712.04011,"volume_ratio":1.1321031276810767,"momentum_score":15.0},{"symbol":"SOXLBUSDT","display_symbol":"SOXLB/USDT","price":34.2,"change":18.998,"volume":68725606.13383,"volume_ratio":0.5593483583960454,"momentum_score":80.2},{"symbol":"PREDICTUSDT","display_symbol":"PREDICT/USDT","price":0.7853,"change":172.69,"volume":61596462.39855,"volume_ratio":1.6882853248389718,"momentum_score":100.0},{"symbol":"ATUSDT","display_symbol":"AT/USDT","price":0.1626,"change":12.241,"volume":45061407.64686,"volume_ratio":3.13664059483938,"momentum_score":100.0},{"symbol":"BNBUSDT","display_symbol":"BNB/USDT","price":450.05,"change":2.545,"volume":47953983.65418,"volume_ratio":1.6255170116417563,"momentum_score":21.8},{"symbol":"HYPEUSDT","display_symbol":"HYPE/USDT","price":60.08,"change":2.613,"volume":46819761.52372,"volume_ratio":2.038635402703467,"momentum_score":28.1},{"symbol":"NVDABUSDT","display_symbol":"NVDAB/USDT","price":127.61,"change":3.177,"volume":43358598.77562,"volume_ratio":0.8915203012474673,"momentum_score":15.0},{"symbol":"TRXUSDT","display_symbol":"TRX/USDT","price":0.2699,"change":0.037,"volume":34350937.8842,"volume_ratio":0.784681645875101,"momentum_score":15.0},{"symbol":"NEARUSDT","display_symbol":"NEAR/USDT","price":2.562,"change":-0.389,"volume":31607293.2692,"volume_ratio":2.05510354091689,"momentum_score":15.0},{"symbol":"LTCUSDT","display_symbol":"LTC/USDT","price":38.51,"change":6.114,"volume":29396176.65615,"volume_ratio":1.0161255962334164,"momentum_score":32.8},{"symbol":"SPCXBUSDT","display_symbol":"SPCXB/USDT","price":144.76,"change":6.347,"volume":26199178.70865,"volume_ratio":2.681157404486613,"momentum_score":73.7},{"symbol":"EDENUSDT","display_symbol":"EDEN/USDT","price":0.11467,"change":-1.109,"volume":29478349.993159,"volume_ratio":0.8645660583544567,"momentum_score":56.6},{"symbol":"PEPEUSDT","display_symbol":"PEPE/USDT","price":3.64e-06,"change":1.111,"volume":22424203.74977866,"volume_ratio":0.3687054632032959,"momentum_score":15.0},{"symbol":"DOGEUSDT","display_symbol":"DOGE/USDT","price":0.04784,"change":1.961,"volume":19880969.63655,"volume_ratio":0.9035781396201219,"momentum_score":15.0},{"symbol":"ENAUSDT","display_symbol":"ENA/USDT","price":0.0999,"change":6.959,"volume":22229400.122512,"volume_ratio":0.14820377599167636,"momentum_score":29.4},{"symbol":"MSTRBUSDT","display_symbol":"MSTRB/USDT","price":62.22,"change":-1.113,"volume":12025367.89807,"volume_ratio":3.540844758952562,"momentum_score":15.0},{"symbol":"XLMUSDT","display_symbol":"XLM/USDT","price":0.1229,"change":3.361,"volume":11809933.6102,"volume_ratio":0.7296472758625742,"momentum_score":15.0},{"symbol":"BARDUSDT","display_symbol":"BARD/USDT","price":0.0875,"change":5.402,"volume":18291444.36249,"volume_ratio":8.052100651558739,"momentum_score":100.0},{"symbol":"STRKUSDT","display_symbol":"STRK/USDT","price":0.03913,"change":-2.9,"volume":12869003.5114614,"volume_ratio":2.565611834271523,"momentum_score":44.1},{"symbol":"GOOGLBUSDT","display_symbol":"GOOGLB/USDT","price":271.47,"change":1.511,"volume":13197441.12178,"volume_ratio":2.7362385511541905,"momentum_score":17.5},{"symbol":"ANTBUSDT","display_symbol":"ANTB/USDT","price":121.17,"change":6.466,"volume":11742058.0025,"volume_ratio":0.4297337443737993,"momentum_score":27.3},{"symbol":"UNIUSDT","display_symbol":"UNI/USDT","price":3.792,"change":2.68,"volume":11819932.82977,"volume_ratio":0.3817435032818051,"momentum_score":15.0},{"symbol":"XAUTUSDT","display_symbol":"XAUT/USDT","price":3706.82,"change":0.028,"volume":9194340.885929,"volume_ratio":0.6944665375976133,"momentum_score":15.0},{"symbol":"LINKUSDT","display_symbol":"LINK/USDT","price":7.255,"change":3.451,"volume":10202859.81243,"volume_ratio":0.5253206809356403,"momentum_score":15.0},{"symbol":"BABYUSDT","display_symbol":"BABY/USDT","price":0.00548,"change":-15.432,"volume":5060056.23215,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SUIUSDT","display_symbol":"SUI/USDT","price":0.5839,"change":2.926,"volume":9319688.0795,"volume_ratio":0.6265156828668177,"momentum_score":15.0},{"symbol":"SOXSBUSDT","display_symbol":"SOXSB/USDT","price":48.55,"change":-17.011,"volume":9485314.7291,"volume_ratio":2.0556856052124424,"momentum_score":100.0},{"symbol":"ALGOUSDT","display_symbol":"ALGO/USDT","price":0.0985,"change":0.817,"volume":8273043.0291,"volume_ratio":2.9370000140136856,"momentum_score":36.7},{"symbol":"KITEUSDT","display_symbol":"KITE/USDT","price":0.0726,"change":-36.148,"volume":18779089.87792,"volume_ratio":1.0564912862381792,"momentum_score":100.0},{"symbol":"WOOUSDT","display_symbol":"WOO/USDT","price":0.0119,"change":-12.112,"volume":6274576.187055,"volume_ratio":1.0303931625254823,"momentum_score":65.8},{"symbol":"CRCLBUSDT","display_symbol":"CRCLB/USDT","price":45.2,"change":1.096,"volume":7638530.0163,"volume_ratio":4.813988855814973,"momentum_score":15.0},{"symbol":"PORTALUSDT","display_symbol":"PORTAL/USDT","price":0.01856,"change":-16.846,"volume":4980469.120383,"volume_ratio":null,"momentum_score":0.0},{"symbol":"MONUSDT","display_symbol":"MON/USDT","price":0.006242,"change":3.259,"volume":7066857.366944,"volume_ratio":0.9546837978615969,"momentum_score":16.4},{"symbol":"ADAUSDT","display_symbol":"ADA/USDT","price":0.1256,"change":1.127,"volume":7640135.59927,"volume_ratio":0.7117310719350314,"momentum_score":15.0},{"symbol":"GIGGLEUSDT","display_symbol":"GIGGLE/USDT","price":18.99,"change":20.101,"volume":8538386.1614,"volume_ratio":2.5347006593473993,"momentum_score":100.0},{"symbol":"XPLUSDT","display_symbol":"XPL/USDT","price":0.02476,"change":10.437,"volume":7495796.61609,"volume_ratio":0.4621712944327408,"momentum_score":44.0},{"symbol":"SHELLUSDT","display_symbol":"SHELL/USDT","price":0.03369,"change":4.95,"volume":5614813.357043,"volume_ratio":2.9848682462979963,"momentum_score":100.0},{"symbol":"SNDKBUSDT","display_symbol":"SNDKB/USDT","price":85.94,"change":3.231,"volume":7112024.5241,"volume_ratio":2.6784432436097085,"momentum_score":37.5},{"symbol":"ZKCUSDT","display_symbol":"ZKC/USDT","price":0.02,"change":12.921,"volume":9414834.25482,"volume_ratio":14.10939115701096,"momentum_score":100.0},{"symbol":"BCHUSDT","display_symbol":"BCH/USDT","price":185.1,"change":3.177,"volume":4585729.1562,"volume_ratio":null,"momentum_score":0.0},{"symbol":"TAOUSDT","display_symbol":"TAO/USDT","price":147.0,"change":3.011,"volume":7067244.79407,"volume_ratio":1.9577125164305178,"momentum_score":31.1},{"symbol":"AAVEUSDT","display_symbol":"AAVE/USDT","price":86.93,"change":-1.339,"volume":6749835.00656,"volume_ratio":0.4949025677147921,"momentum_score":15.0},{"symbol":"WLDUSDT","display_symbol":"WLD/USDT","price":0.2011,"change":0.802,"volume":6361788.54852,"volume_ratio":1.449999778338297,"momentum_score":15.0},{"symbol":"MARSCOINUSDT","display_symbol":"MARSCOIN/USDT","price":0.0412,"change":12.877,"volume":6334138.55899,"volume_ratio":0.905193823105216,"momentum_score":61.5},{"symbol":"RWUSDUSDT","display_symbol":"RWUSD/USDT","price":1.0002,"change":0.0,"volume":5776500.7703,"volume_ratio":3.0279319182371607,"momentum_score":15.0},{"symbol":"KORUBUSDT","display_symbol":"KORUB/USDT","price":6.65,"change":6.4,"volume":4973934.45,"volume_ratio":null,"momentum_score":0.0},{"symbol":"TRUMPUSDT","display_symbol":"TRUMP/USDT","price":0.745,"change":3.047,"volume":5551126.811666,"volume_ratio":0.4674746515405876,"momentum_score":15.0},{"symbol":"MMTUSDT","display_symbol":"MMT/USDT","price":0.1144,"change":2.234,"volume":3009564.60492,"volume_ratio":null,"momentum_score":0.0},{"symbol":"MUBUSDT","display_symbol":"MUB/USDT","price":764.13,"change":9.034,"volume":5321851.33639,"volume_ratio":null,"momentum_score":0.0},{"symbol":"AVAXUSDT","display_symbol":"AVAX/USDT","price":5.86,"change":5.397,"volume":8440303.54007,"volume_ratio":0.3389996133638277,"momentum_score":22.8},{"symbol":"QQQBUSDT","display_symbol":"QQQB/USDT","price":642.84,"change":2.672,"volume":4418463.99506,"volume_ratio":null,"momentum_score":0.0},{"symbol":"FFUSDT","display_symbol":"FF/USDT","price":0.04349,"change":-0.662,"volume":4790602.887348,"volume_ratio":null,"momentum_score":0.0},{"symbol":"PAXGUSDT","display_symbol":"PAXG/USDT","price":3703.26,"change":0.115,"volume":4089718.59649,"volume_ratio":null,"momentum_score":0.0},{"symbol":"BLURUSDT","display_symbol":"BLUR/USDT","price":0.00335,"change":-4.816,"volume":2440673.734143,"volume_ratio":null,"momentum_score":0.0},{"symbol":"FETUSDT","display_symbol":"FET/USDT","price":0.0851,"change":0.118,"volume":4477165.96818,"volume_ratio":null,"momentum_score":0.0},{"symbol":"PUMPUSDT","display_symbol":"PUMP/USDT","price":0.002317,"change":-0.898,"volume":3872839.828997,"volume_ratio":null,"momentum_score":0.0},{"symbol":"BREVUSDT","display_symbol":"BREV/USDT","price":0.0518,"change":0.388,"volume":4166152.74504,"volume_ratio":null,"momentum_score":0.0},{"symbol":"NOMUSDT","display_symbol":"NOM/USDT","price":0.001023,"change":10.118,"volume":3959701.587847,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ERAUSDT","display_symbol":"ERA/USDT","price":0.0462,"change":1.762,"volume":4267700.74829,"volume_ratio":null,"momentum_score":0.0},{"symbol":"BERAUSDT","display_symbol":"BERA/USDT","price":0.066,"change":5.939,"volume":4089127.1074992,"volume_ratio":null,"momentum_score":0.0},{"symbol":"GRAMUSDT","display_symbol":"GRAM/USDT","price":0.771,"change":3.763,"volume":3570536.23616,"volume_ratio":null,"momentum_score":0.0},{"symbol":"COMPUSDT","display_symbol":"COMP/USDT","price":11.48,"change":6.494,"volume":3875523.46204,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SENTUSDT","display_symbol":"SENT/USDT","price":0.02564,"change":5.994,"volume":3614194.38577,"volume_ratio":null,"momentum_score":0.0},{"symbol":"XUSDUSDT","display_symbol":"XUSD/USDT","price":1.0006,"change":-0.03,"volume":1581653.9999,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SYNUSDT","display_symbol":"SYN/USDT","price":0.06595,"change":13.18,"volume":2031652.140432,"volume_ratio":null,"momentum_score":0.0},{"symbol":"INITUSDT","display_symbol":"INIT/USDT","price":0.14912,"change":10.503,"volume":3546760.432402,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ALLOUSDT","display_symbol":"ALLO/USDT","price":0.1388,"change":16.877,"volume":3279483.731,"volume_ratio":null,"momentum_score":0.0},{"symbol":"DOTUSDT","display_symbol":"DOT/USDT","price":0.538,"change":1.701,"volume":3008726.49735,"volume_ratio":null,"momentum_score":0.0},{"symbol":"EWYBUSDT","display_symbol":"EWYB/USDT","price":142.65,"change":2.112,"volume":3142826.27757,"volume_ratio":null,"momentum_score":0.0},{"symbol":"INJUSDT","display_symbol":"INJ/USDT","price":4.892,"change":0.824,"volume":2740392.87855,"volume_ratio":null,"momentum_score":0.0},{"symbol":"APEUSDT","display_symbol":"APE/USDT","price":0.0515,"change":3.629,"volume":2711591.29548,"volume_ratio":null,"momentum_score":0.0},{"symbol":"HBARUSDT","display_symbol":"HBAR/USDT","price":0.04694,"change":1.404,"volume":2948030.87517,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ONDOUSDT","display_symbol":"ONDO/USDT","price":0.2168,"change":1.025,"volume":2916730.33539,"volume_ratio":null,"momentum_score":0.0},{"symbol":"HEIUSDT","display_symbol":"HEI/USDT","price":0.0464,"change":14.64,"volume":5273060.7997,"volume_ratio":null,"momentum_score":0.0},{"symbol":"TSLABUSDT","display_symbol":"TSLAB/USDT","price":351.65,"change":3.26,"volume":2661433.76785,"volume_ratio":null,"momentum_score":0.0},{"symbol":"AEROUSDT","display_symbol":"AERO/USDT","price":0.3338,"change":3.471,"volume":2454372.66225,"volume_ratio":null,"momentum_score":0.0},{"symbol":"TQQQBUSDT","display_symbol":"TQQQB/USDT","price":46.26,"change":7.908,"volume":2502472.166,"volume_ratio":null,"momentum_score":0.0},{"symbol":"牛来USDT","display_symbol":"牛来/USDT","price":0.03438,"change":6.903,"volume":2755362.28489,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ICPUSDT","display_symbol":"ICP/USDT","price":1.505,"change":-1.569,"volume":2513533.78533,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ZROUSDT","display_symbol":"ZRO/USDT","price":0.64,"change":2.894,"volume":2348957.45535,"volume_ratio":null,"momentum_score":0.0},{"symbol":"LUMIAUSDT","display_symbol":"LUMIA/USDT","price":0.0394,"change":2.073,"volume":1487109.477475,"volume_ratio":null,"momentum_score":0.0},{"symbol":"QNTUSDT","display_symbol":"QNT/USDT","price":112.65,"change":-0.626,"volume":2628725.75015,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SAHARAUSDT","display_symbol":"SAHARA/USDT","price":0.00383,"change":-5.897,"volume":1564911.47914,"volume_ratio":null,"momentum_score":0.0},{"symbol":"WLFIUSDT","display_symbol":"WLFI/USDT","price":0.0067,"change":6.349,"volume":2210209.43606,"volume_ratio":null,"momentum_score":0.0},{"symbol":"FILUSDT","display_symbol":"FIL/USDT","price":0.3923,"change":2.912,"volume":2246521.56263,"volume_ratio":null,"momentum_score":0.0},{"symbol":"STRAXUSDT","display_symbol":"STRAX/USDT","price":0.00552,"change":3.371,"volume":2963128.33526,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SQQQBUSDT","display_symbol":"SQQQB/USDT","price":47.0,"change":-6.746,"volume":1567367.0487,"volume_ratio":null,"momentum_score":0.0},{"symbol":"BIOUSDT","display_symbol":"BIO/USDT","price":0.01243,"change":3.58,"volume":2718257.245333,"volume_ratio":null,"momentum_score":0.0},{"symbol":"NMRUSDT","display_symbol":"NMR/USDT","price":7.88,"change":-1.99,"volume":2207073.5274,"volume_ratio":null,"momentum_score":0.0},{"symbol":"JSTUSDT","display_symbol":"JST/USDT","price":0.15084,"change":4.006,"volume":2696197.176665,"volume_ratio":null,"momentum_score":0.0},{"symbol":"TIAUSDT","display_symbol":"TIA/USDT","price":0.2337,"change":-1.1,"volume":5400411.854598,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ASTERUSDT","display_symbol":"ASTER/USDT","price":0.3888,"change":-0.359,"volume":2561755.53409,"volume_ratio":null,"momentum_score":0.0},{"symbol":"WINUSDT","display_symbol":"WIN/USDT","price":6.045e-05,"change":8.233,"volume":2917922.15808823,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ARBUSDT","display_symbol":"ARB/USDT","price":0.0991,"change":4.202,"volume":5358400.06316,"volume_ratio":null,"momentum_score":0.0},{"symbol":"WBTCUSDT","display_symbol":"WBTC/USDT","price":47617.7,"change":2.431,"volume":3024662.7352317,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SNXXBUSDT","display_symbol":"SNXXB/USDT","price":14.75,"change":6.884,"volume":2177475.5599,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SKHYBUSDT","display_symbol":"SKHYB/USDT","price":128.92,"change":6.063,"volume":2106097.77149,"volume_ratio":null,"momentum_score":0.0},{"symbol":"CKBUSDT","display_symbol":"CKB/USDT","price":0.001307,"change":-1.507,"volume":2119530.229008,"volume_ratio":null,"momentum_score":0.0},{"symbol":"1000CHEEMSUSDT","display_symbol":"1000CHEEMS/USDT","price":0.000298,"change":7.942,"volume":1898264.525895,"volume_ratio":null,"momentum_score":0.0},{"symbol":"BNCBUSDT","display_symbol":"BNCB/USDT","price":2.49,"change":2.049,"volume":2229888.261,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ACTUSDT","display_symbol":"ACT/USDT","price":0.01254,"change":-5.43,"volume":1617731.429098,"volume_ratio":null,"momentum_score":0.0},{"symbol":"AMZNBUSDT","display_symbol":"AMZNB/USDT","price":253.69,"change":2.513,"volume":2144869.25208,"volume_ratio":null,"momentum_score":0.0},{"symbol":"AVGOBUSDT","display_symbol":"AVGOB/USDT","price":352.28,"change":11.228,"volume":2054544.92319,"volume_ratio":null,"momentum_score":0.0},{"symbol":"币安人生USDT","display_symbol":"币安人生/USDT","price":0.4804,"change":-4.53,"volume":1845586.82714,"volume_ratio":null,"momentum_score":0.0},{"symbol":"DASHUSDT","display_symbol":"DASH/USDT","price":28.27,"change":1.91,"volume":1775864.58034,"volume_ratio":null,"momentum_score":0.0},{"symbol":"APTUSDT","display_symbol":"APT/USDT","price":0.3327,"change":-1.099,"volume":2140872.179186,"volume_ratio":null,"momentum_score":0.0},{"symbol":"HEMIUSDT","display_symbol":"HEMI/USDT","price":0.00247,"change":-9.191,"volume":1675300.727789,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ZKPUSDT","display_symbol":"ZKP/USDT","price":0.0231,"change":5.963,"volume":1962493.04799,"volume_ratio":null,"momentum_score":0.0},{"symbol":"POLUSDT","display_symbol":"POL/USDT","price":0.06192,"change":1.359,"volume":1759492.662605,"volume_ratio":null,"momentum_score":0.0},{"symbol":"OPNUSDT","display_symbol":"OPN/USDT","price":0.0276,"change":0.73,"volume":1667773.79192,"volume_ratio":null,"momentum_score":0.0},{"symbol":"ZAMAUSDT","display_symbol":"ZAMA/USDT","price":0.03806,"change":-1.014,"volume":1789863.68008,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SAPIENUSDT","display_symbol":"SAPIEN/USDT","price":0.03305,"change":-9.323,"volume":1637941.571239,"volume_ratio":null,"momentum_score":0.0},{"symbol":"PENGUUSDT","display_symbol":"PENGU/USDT","price":0.00322,"change":1.641,"volume":1551512.239827,"volume_ratio":null,"momentum_score":0.0},{"symbol":"UMAUSDT","display_symbol":"UMA/USDT","price":0.219,"change":-7.983,"volume":1684208.9599,"volume_ratio":null,"momentum_score":0.0},{"symbol":"COINBUSDT","display_symbol":"COINB/USDT","price":99.57,"change":1.519,"volume":1687588.43092,"volume_ratio":null,"momentum_score":0.0},{"symbol":"INTCBUSDT","display_symbol":"INTCB/USDT","price":54.71,"change":4.768,"volume":1532634.40529,"volume_ratio":null,"momentum_score":0.0},{"symbol":"RENDERUSDT","display_symbol":"RENDER/USDT","price":1.058,"change":-0.377,"volume":1609610.8641,"volume_ratio":null,"momentum_score":0.0},{"symbol":"NBISBUSDT","display_symbol":"NBISB/USDT","price":85.16,"change":-3.282,"volume":1529347.46268,"volume_ratio":null,"momentum_score":0.0},{"symbol":"RAYUSDT","display_symbol":"RAY/USDT","price":1.1334,"change":-0.944,"volume":1622047.51355,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SPYBUSDT","display_symbol":"SPYB/USDT","price":709.11,"change":1.432,"volume":1566731.28561,"volume_ratio":null,"momentum_score":0.0},{"symbol":"MOVRUSDT","display_symbol":"MOVR/USDT","price":0.365,"change":8.955,"volume":1810202.654785,"volume_ratio":null,"momentum_score":0.0},{"symbol":"SPKUSDT","display_symbol":"SPK/USDT","price":0.012579,"change":11.988,"volume":1678324.547503,"volume_ratio":null,"momentum_score":0.0},{"symbol":"BFUSDUSDT","display_symbol":"BFUSD/USDT","price":0.9995,"change":0.01,"volume":1708467.0715,"volume_ratio":null,"momentum_score":0.0},{"symbol":"PORTOUSDT","display_symbol":"PORTO/USDT","price":0.254,"change":13.514,"volume":1487572.03891,"volume_ratio":null,"momentum_score":0.0},{"symbol":"BTTCUSDT","display_symbol":"BTTC/USDT","price":3.7e-07,"change":5.714,"volume":1493432.2181733,"volume_ratio":null,"momentum_score":0.0},{"symbol":"JOEUSDT","display_symbol":"JOE/USDT","price":0.0236,"change":33.146,"volume":1600002.008298,"volume_ratio":null,"momentum_score":0.0}],"updated_at":"2026-12-12T09:04:52.074743+00:00"}
+{
+  "timeframe": "24h",
+  "bubbles": [
+    {
+      "symbol": "BTCUSDT",
+      "display_symbol": "BTC/USDT",
+      "price": 47707.77,
+      "change": 1.961,
+      "volume": 1147271683.2079227,
+      "volume_ratio": 0.8630380292695129,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "ETHUSDT",
+      "display_symbol": "ETH/USDT",
+      "price": 1463.19,
+      "change": 0.524,
+      "volume": 319555219.968141,
+      "volume_ratio": 2.601336161773582,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "SOLUSDT",
+      "display_symbol": "SOL/USDT",
+      "price": 57.96,
+      "change": 1.169,
+      "volume": 246759470.95365,
+      "volume_ratio": 0.5959553895781045,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "ZECUSDT",
+      "display_symbol": "ZEC/USDT",
+      "price": 745.02,
+      "change": 3.164,
+      "volume": 129545354.6148,
+      "volume_ratio": 0.5791089557022406,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "XRPUSDT",
+      "display_symbol": "XRP/USDT",
+      "price": 0.7806,
+      "change": -0.013,
+      "volume": 89410121.38214,
+      "volume_ratio": 0.36519526465428975,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "display_symbol": "SOXLB/USDT",
+      "price": 34.28,
+      "change": 9.486,
+      "volume": 62840523.87852,
+      "volume_ratio": 0.4090704808278768,
+      "momentum_score": 40.0
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "display_symbol": "PREDICT/USDT",
+      "price": 0.7758,
+      "change": 6.321,
+      "volume": 55010175.74043,
+      "volume_ratio": 1.1099253572331975,
+      "momentum_score": 100.0
+    },
+    {
+      "symbol": "BNBUSDT",
+      "display_symbol": "BNB/USDT",
+      "price": 449.92,
+      "change": 1.527,
+      "volume": 46764954.75002,
+      "volume_ratio": 0.7644586073182876,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "display_symbol": "HYPE/USDT",
+      "price": 60.04,
+      "change": 1.505,
+      "volume": 44374078.29237,
+      "volume_ratio": 0.19714386111202406,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "ATUSDT",
+      "display_symbol": "AT/USDT",
+      "price": 0.1467,
+      "change": 1.16,
+      "volume": 40963882.62614,
+      "volume_ratio": 1.7404128599990052,
+      "momentum_score": 100.0
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "display_symbol": "NVDAB/USDT",
+      "price": 127.62,
+      "change": 0.639,
+      "volume": 36825882.90125,
+      "volume_ratio": 0.8940493770266383,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "TRXUSDT",
+      "display_symbol": "TRX/USDT",
+      "price": 0.2705,
+      "change": 0.259,
+      "volume": 32594009.28496,
+      "volume_ratio": 1.0362017089431739,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "NEARUSDT",
+      "display_symbol": "NEAR/USDT",
+      "price": 2.542,
+      "change": -2.342,
+      "volume": 31049835.1931,
+      "volume_ratio": 0.6267887331514586,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "EDENUSDT",
+      "display_symbol": "EDEN/USDT",
+      "price": 0.12196,
+      "change": 3.683,
+      "volume": 30675482.396383,
+      "volume_ratio": 1.718207775409766,
+      "momentum_score": 100.0
+    },
+    {
+      "symbol": "LTCUSDT",
+      "display_symbol": "LTC/USDT",
+      "price": 38.86,
+      "change": 6.146,
+      "volume": 29495473.68923,
+      "volume_ratio": 1.4115779594932178,
+      "momentum_score": 45.8
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "display_symbol": "SPCXB/USDT",
+      "price": 144.66,
+      "change": 4.788,
+      "volume": 24928257.42727,
+      "volume_ratio": 0.5763169967961019,
+      "momentum_score": 20.2
+    },
+    {
+      "symbol": "ENAUSDT",
+      "display_symbol": "ENA/USDT",
+      "price": 0.0996,
+      "change": 4.953,
+      "volume": 21918238.108406,
+      "volume_ratio": 0.4133823565809607,
+      "momentum_score": 20.9
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "display_symbol": "PEPE/USDT",
+      "price": 3.62e-06,
+      "change": 0.276,
+      "volume": 21693415.64687416,
+      "volume_ratio": 0.3174151178024419,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "display_symbol": "DOGE/USDT",
+      "price": 0.0477,
+      "change": 0.611,
+      "volume": 19757743.55151,
+      "volume_ratio": 1.3354818874469698,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "KITEUSDT",
+      "display_symbol": "KITE/USDT",
+      "price": 0.0759,
+      "change": -34.738,
+      "volume": 19448930.80297,
+      "volume_ratio": 0.4326839076075576,
+      "momentum_score": 100.0
+    },
+    {
+      "symbol": "BARDUSDT",
+      "display_symbol": "BARD/USDT",
+      "price": 0.0823,
+      "change": 1.355,
+      "volume": 13447352.7931,
+      "volume_ratio": 0.9080854529946758,
+      "momentum_score": 90.5
+    },
+    {
+      "symbol": "GOOGLBUSDT",
+      "display_symbol": "GOOGLB/USDT",
+      "price": 271.46,
+      "change": 0.459,
+      "volume": 12722656.57951,
+      "volume_ratio": 0.09588452497954636,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "STRKUSDT",
+      "display_symbol": "STRK/USDT",
+      "price": 0.03846,
+      "change": -7.196,
+      "volume": 12557667.3409858,
+      "volume_ratio": 2.2613264143088876,
+      "momentum_score": 83.5
+    },
+    {
+      "symbol": "UNIUSDT",
+      "display_symbol": "UNI/USDT",
+      "price": 3.8,
+      "change": 0.796,
+      "volume": 11537173.17013,
+      "volume_ratio": 0.7550715112173421,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "display_symbol": "ANTB/USDT",
+      "price": 121.36,
+      "change": 3.656,
+      "volume": 11421992.23417,
+      "volume_ratio": 0.3614990076204698,
+      "momentum_score": 15.4
+    },
+    {
+      "symbol": "MSTRBUSDT",
+      "display_symbol": "MSTRB/USDT",
+      "price": 62.45,
+      "change": -2.527,
+      "volume": 11145412.88685,
+      "volume_ratio": 1.713001734434838,
+      "momentum_score": 22.8
+    },
+    {
+      "symbol": "XLMUSDT",
+      "display_symbol": "XLM/USDT",
+      "price": 0.123,
+      "change": 2.075,
+      "volume": 10525748.346,
+      "volume_ratio": 0.49896679349604334,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "LINKUSDT",
+      "display_symbol": "LINK/USDT",
+      "price": 7.218,
+      "change": 1.704,
+      "volume": 10189846.41895,
+      "volume_ratio": 2.128614249432978,
+      "momentum_score": 19.1
+    },
+    {
+      "symbol": "ZKCUSDT",
+      "display_symbol": "ZKC/USDT",
+      "price": 0.0204,
+      "change": 10.929,
+      "volume": 9395142.28801,
+      "volume_ratio": 0.5579766302747629,
+      "momentum_score": 49.9
+    },
+    {
+      "symbol": "GIGGLEUSDT",
+      "display_symbol": "GIGGLE/USDT",
+      "price": 19.36,
+      "change": 20.398,
+      "volume": 9340522.29313,
+      "volume_ratio": 3.321100884920623,
+      "momentum_score": 100.0
+    },
+    {
+      "symbol": "SUIUSDT",
+      "display_symbol": "SUI/USDT",
+      "price": 0.5833,
+      "change": 1.496,
+      "volume": 9146052.3047,
+      "volume_ratio": 0.8303717225042012,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "SOXSBUSDT",
+      "display_symbol": "SOXSB/USDT",
+      "price": 48.41,
+      "change": -10.202,
+      "volume": 8813134.5207,
+      "volume_ratio": 0.4865511961584845,
+      "momentum_score": 43.1
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "display_symbol": "AVAX/USDT",
+      "price": 5.83,
+      "change": 3.959,
+      "volume": 8500809.65757,
+      "volume_ratio": 0.27844397335267124,
+      "momentum_score": 16.7
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "display_symbol": "ALGO/USDT",
+      "price": 0.0991,
+      "change": 0.507,
+      "volume": 7904554.3627,
+      "volume_ratio": 1.4792374237504564,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "ADAUSDT",
+      "display_symbol": "ADA/USDT",
+      "price": 0.1254,
+      "change": -0.159,
+      "volume": 7512472.68686,
+      "volume_ratio": 1.3316700032540791,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "XPLUSDT",
+      "display_symbol": "XPL/USDT",
+      "price": 0.0245,
+      "change": 8.448,
+      "volume": 7331265.857282,
+      "volume_ratio": 0.637336703179684,
+      "momentum_score": 35.6
+    },
+    {
+      "symbol": "CRCLBUSDT",
+      "display_symbol": "CRCLB/USDT",
+      "price": 45.43,
+      "change": -0.132,
+      "volume": 7275077.5542,
+      "volume_ratio": 1.4250261880414612,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "display_symbol": "AAVE/USDT",
+      "price": 87.69,
+      "change": -0.904,
+      "volume": 6943897.30995,
+      "volume_ratio": 1.0414439785487617,
+      "momentum_score": 21.9
+    },
+    {
+      "symbol": "TAOUSDT",
+      "display_symbol": "TAO/USDT",
+      "price": 146.4,
+      "change": 1.737,
+      "volume": 6838215.21874,
+      "volume_ratio": 0.9771218124985297,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "display_symbol": "XAUT/USDT",
+      "price": 3706.91,
+      "change": -0.105,
+      "volume": 6529672.898035,
+      "volume_ratio": 0.6742048575186828,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "display_symbol": "MARSCOIN/USDT",
+      "price": 0.0406,
+      "change": 5.729,
+      "volume": 6394196.69323,
+      "volume_ratio": 1.7371856252496847,
+      "momentum_score": 52.5
+    },
+    {
+      "symbol": "HEIUSDT",
+      "display_symbol": "HEI/USDT",
+      "price": 0.0476,
+      "change": 17.822,
+      "volume": 6214443.52723,
+      "volume_ratio": 2.0688437238855277,
+      "momentum_score": 100.0
+    },
+    {
+      "symbol": "WLDUSDT",
+      "display_symbol": "WLD/USDT",
+      "price": 0.2011,
+      "change": 0.099,
+      "volume": 6025232.74092,
+      "volume_ratio": 0.7474555967528435,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "SNDKBUSDT",
+      "display_symbol": "SNDKB/USDT",
+      "price": 85.87,
+      "change": -1.06,
+      "volume": 6015015.4783,
+      "volume_ratio": 0.5229015914778008,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "RWUSDUSDT",
+      "display_symbol": "RWUSD/USDT",
+      "price": 1.0002,
+      "change": 0.01,
+      "volume": 5874986.154,
+      "volume_ratio": 2.9658995372679806,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "display_symbol": "TRUMP/USDT",
+      "price": 0.741,
+      "change": 0.135,
+      "volume": 5558952.566585,
+      "volume_ratio": 3.491619118052093,
+      "momentum_score": 43.6
+    },
+    {
+      "symbol": "TIAUSDT",
+      "display_symbol": "TIA/USDT",
+      "price": 0.232,
+      "change": -2.888,
+      "volume": 5535478.323622,
+      "volume_ratio": 0.3384237123268192,
+      "momentum_score": 15.0
+    },
+    {
+      "symbol": "MONUSDT",
+      "display_symbol": "MON/USDT",
+      "price": 0.006218,
+      "change": -5.952,
+      "volume": 5504989.480017,
+      "volume_ratio": 0.5987329008329869,
+      "momentum_score": 25.1
+    },
+    {
+      "symbol": "ARBUSDT",
+      "display_symbol": "ARB/USDT",
+      "price": 0.0982,
+      "change": 2.505,
+      "volume": 5487110.46798,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "display_symbol": "SHELL/USDT",
+      "price": 0.0332,
+      "change": 12.2,
+      "volume": 5356098.173769,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "WOOUSDT",
+      "display_symbol": "WOO/USDT",
+      "price": 0.01179,
+      "change": -5.948,
+      "volume": 4852654.525533,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "MUBUSDT",
+      "display_symbol": "MUB/USDT",
+      "price": 764.84,
+      "change": 5.254,
+      "volume": 4802907.26322,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "KORUBUSDT",
+      "display_symbol": "KORUB/USDT",
+      "price": 6.68,
+      "change": 1.52,
+      "volume": 4618424.3957,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ALLOUSDT",
+      "display_symbol": "ALLO/USDT",
+      "price": 0.1345,
+      "change": 10.336,
+      "volume": 4570554.31995,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "FFUSDT",
+      "display_symbol": "FF/USDT",
+      "price": 0.04339,
+      "change": 1.807,
+      "volume": 4544116.032207,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "display_symbol": "PORTAL/USDT",
+      "price": 0.0187,
+      "change": -17.476,
+      "volume": 4500586.773327,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "INITUSDT",
+      "display_symbol": "INIT/USDT",
+      "price": 0.15384,
+      "change": 16.886,
+      "volume": 4474614.932856,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "FETUSDT",
+      "display_symbol": "FET/USDT",
+      "price": 0.0851,
+      "change": -1.618,
+      "volume": 4364024.5573,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BABYUSDT",
+      "display_symbol": "BABY/USDT",
+      "price": 0.00541,
+      "change": -8.46,
+      "volume": 4349376.1768,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "QQQBUSDT",
+      "display_symbol": "QQQB/USDT",
+      "price": 643.16,
+      "change": 1.453,
+      "volume": 4155795.12374,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ERAUSDT",
+      "display_symbol": "ERA/USDT",
+      "price": 0.0462,
+      "change": 0.217,
+      "volume": 4126960.18998,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BCHUSDT",
+      "display_symbol": "BCH/USDT",
+      "price": 185.0,
+      "change": 2.435,
+      "volume": 4105069.7395,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "NOMUSDT",
+      "display_symbol": "NOM/USDT",
+      "price": 0.001019,
+      "change": 3.874,
+      "volume": 3933763.715158,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "display_symbol": "PUMP/USDT",
+      "price": 0.002323,
+      "change": -1.19,
+      "volume": 3903042.339982,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "COMPUSDT",
+      "display_symbol": "COMP/USDT",
+      "price": 11.54,
+      "change": 6.556,
+      "volume": 3848542.50978,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "PAXGUSDT",
+      "display_symbol": "PAXG/USDT",
+      "price": 3704.71,
+      "change": -0.046,
+      "volume": 3528499.631145,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "GRAMUSDT",
+      "display_symbol": "GRAM/USDT",
+      "price": 0.774,
+      "change": 2.789,
+      "volume": 3506693.4524,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BERAUSDT",
+      "display_symbol": "BERA/USDT",
+      "price": 0.066,
+      "change": -1.932,
+      "volume": 3089436.426456,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "STRAXUSDT",
+      "display_symbol": "STRAX/USDT",
+      "price": 0.00556,
+      "change": 2.578,
+      "volume": 2995385.71828,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "DOTUSDT",
+      "display_symbol": "DOT/USDT",
+      "price": 0.536,
+      "change": -0.372,
+      "volume": 2941392.73437,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "WBTCUSDT",
+      "display_symbol": "WBTC/USDT",
+      "price": 47706.24,
+      "change": 1.904,
+      "volume": 2920682.3582898,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "display_symbol": "ONDO/USDT",
+      "price": 0.2168,
+      "change": -0.184,
+      "volume": 2913402.76795,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "WINUSDT",
+      "display_symbol": "WIN/USDT",
+      "price": 6.07e-05,
+      "change": 7.93,
+      "volume": 2901983.87457944,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "APEUSDT",
+      "display_symbol": "APE/USDT",
+      "price": 0.0515,
+      "change": 4.675,
+      "volume": 2896676.307032,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "HBARUSDT",
+      "display_symbol": "HBAR/USDT",
+      "price": 0.04689,
+      "change": 0.235,
+      "volume": 2751737.92356,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BIOUSDT",
+      "display_symbol": "BIO/USDT",
+      "price": 0.0124,
+      "change": 1.723,
+      "volume": 2744949.31825,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "SENTUSDT",
+      "display_symbol": "SENT/USDT",
+      "price": 0.02556,
+      "change": 2.899,
+      "volume": 2708841.36723,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "\u725b\u6765USDT",
+      "display_symbol": "\u725b\u6765/USDT",
+      "price": 0.03443,
+      "change": 4.682,
+      "volume": 2644160.90722,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ASTERUSDT",
+      "display_symbol": "ASTER/USDT",
+      "price": 0.3887,
+      "change": -0.614,
+      "volume": 2615471.062421,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "MMTUSDT",
+      "display_symbol": "MMT/USDT",
+      "price": 0.1144,
+      "change": 1.87,
+      "volume": 2571291.12758,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "INJUSDT",
+      "display_symbol": "INJ/USDT",
+      "price": 4.888,
+      "change": 0.431,
+      "volume": 2552835.17004,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "JSTUSDT",
+      "display_symbol": "JST/USDT",
+      "price": 0.15079,
+      "change": 3.175,
+      "volume": 2548707.893784,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ICPUSDT",
+      "display_symbol": "ICP/USDT",
+      "price": 1.51,
+      "change": -2.329,
+      "volume": 2527063.93157,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "QNTUSDT",
+      "display_symbol": "QNT/USDT",
+      "price": 112.6,
+      "change": -2.679,
+      "volume": 2500221.97901,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "TSLABUSDT",
+      "display_symbol": "TSLAB/USDT",
+      "price": 351.76,
+      "change": 1.206,
+      "volume": 2366528.602,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "AEROUSDT",
+      "display_symbol": "AERO/USDT",
+      "price": 0.3329,
+      "change": 2.557,
+      "volume": 2345715.25815,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "display_symbol": "WLFI/USDT",
+      "price": 0.0065,
+      "change": 0.0,
+      "volume": 2271780.80647,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ZROUSDT",
+      "display_symbol": "ZRO/USDT",
+      "price": 0.639,
+      "change": 1.429,
+      "volume": 2270292.86746,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BNCBUSDT",
+      "display_symbol": "BNCB/USDT",
+      "price": 2.49,
+      "change": 0.81,
+      "volume": 2226845.73,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BLURUSDT",
+      "display_symbol": "BLUR/USDT",
+      "price": 0.00338,
+      "change": -6.887,
+      "volume": 2169940.549941,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "FILUSDT",
+      "display_symbol": "FIL/USDT",
+      "price": 0.3931,
+      "change": 1.314,
+      "volume": 2150018.185199,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ZKPUSDT",
+      "display_symbol": "ZKP/USDT",
+      "price": 0.0236,
+      "change": 3.965,
+      "volume": 2103719.17903,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "CKBUSDT",
+      "display_symbol": "CKB/USDT",
+      "price": 0.001276,
+      "change": -2.299,
+      "volume": 2094194.741537,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "AMZNBUSDT",
+      "display_symbol": "AMZNB/USDT",
+      "price": 253.78,
+      "change": 1.614,
+      "volume": 2087336.92825,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "APTUSDT",
+      "display_symbol": "APT/USDT",
+      "price": 0.3329,
+      "change": -1.973,
+      "volume": 2085232.488017,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BFUSDUSDT",
+      "display_symbol": "BFUSD/USDT",
+      "price": 0.9996,
+      "change": 0.01,
+      "volume": 2049708.4859,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "TQQQBUSDT",
+      "display_symbol": "TQQQB/USDT",
+      "price": 46.34,
+      "change": 4.182,
+      "volume": 2049490.4117,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "SNXXBUSDT",
+      "display_symbol": "SNXXB/USDT",
+      "price": 14.74,
+      "change": -2.319,
+      "volume": 1965341.4799,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "AVGOBUSDT",
+      "display_symbol": "AVGOB/USDT",
+      "price": 352.87,
+      "change": 8.569,
+      "volume": 1889426.04234,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "MOVRUSDT",
+      "display_symbol": "MOVR/USDT",
+      "price": 0.366,
+      "change": 3.343,
+      "volume": 1884905.223757,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "JOEUSDT",
+      "display_symbol": "JOE/USDT",
+      "price": 0.0203,
+      "change": 11.538,
+      "volume": 1855204.945872,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "NMRUSDT",
+      "display_symbol": "NMR/USDT",
+      "price": 7.91,
+      "change": -2.826,
+      "volume": 1819329.8157,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "1000CHEEMSUSDT",
+      "display_symbol": "1000CHEEMS/USDT",
+      "price": 0.000289,
+      "change": -0.345,
+      "volume": 1808305.607154,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "ZAMAUSDT",
+      "display_symbol": "ZAMA/USDT",
+      "price": 0.0378,
+      "change": -0.865,
+      "volume": 1807142.44346,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "DASHUSDT",
+      "display_symbol": "DASH/USDT",
+      "price": 28.22,
+      "change": 0.714,
+      "volume": 1802241.92401,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "display_symbol": "\u5e01\u5b89\u4eba\u751f/USDT",
+      "price": 0.4781,
+      "change": -5.233,
+      "volume": 1777201.23095,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "SYNUSDT",
+      "display_symbol": "SYN/USDT",
+      "price": 0.06673,
+      "change": 15.228,
+      "volume": 1734605.017858,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "SPKUSDT",
+      "display_symbol": "SPK/USDT",
+      "price": 0.012429,
+      "change": 8.015,
+      "volume": 1683565.088665,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "SKHYBUSDT",
+      "display_symbol": "SKHYB/USDT",
+      "price": 129.28,
+      "change": 3.3,
+      "volume": 1674522.26041,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "POLUSDT",
+      "display_symbol": "POL/USDT",
+      "price": 0.06172,
+      "change": -0.436,
+      "volume": 1669131.161927,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "PORTOUSDT",
+      "display_symbol": "PORTO/USDT",
+      "price": 0.312,
+      "change": 32.035,
+      "volume": 1661650.23128,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "BREVUSDT",
+      "display_symbol": "BREV/USDT",
+      "price": 0.0512,
+      "change": -6.227,
+      "volume": 1611143.41444,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "EWYBUSDT",
+      "display_symbol": "EWYB/USDT",
+      "price": 142.77,
+      "change": 0.493,
+      "volume": 1609253.31568,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "RAYUSDT",
+      "display_symbol": "RAY/USDT",
+      "price": 1.1345,
+      "change": -1.536,
+      "volume": 1584235.83877,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "RENDERUSDT",
+      "display_symbol": "RENDER/USDT",
+      "price": 1.058,
+      "change": -1.764,
+      "volume": 1579306.556,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "COINBUSDT",
+      "display_symbol": "COINB/USDT",
+      "price": 99.74,
+      "change": 0.201,
+      "volume": 1562634.63175,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "SPYBUSDT",
+      "display_symbol": "SPYB/USDT",
+      "price": 709.43,
+      "change": 0.768,
+      "volume": 1546020.89328,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "PENGUUSDT",
+      "display_symbol": "PENGU/USDT",
+      "price": 0.003206,
+      "change": -0.342,
+      "volume": 1537870.525631,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "TFUELUSDT",
+      "display_symbol": "TFUEL/USDT",
+      "price": 0.00667,
+      "change": 17.43,
+      "volume": 1453246.85987,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    },
+    {
+      "symbol": "INTCBUSDT",
+      "display_symbol": "INTCB/USDT",
+      "price": 54.74,
+      "change": 1.521,
+      "volume": 1395053.02281,
+      "volume_ratio": null,
+      "momentum_score": 0.0
+    }
+  ],
+  "updated_at": "2026-12-12T10:33:56.072805+00:00"
+}
